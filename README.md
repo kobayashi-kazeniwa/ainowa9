@@ -9,8 +9,8 @@
 |---|---|
 | `index.html` | 当日の投影スライド54枚。ブラウザで開くと矢印キーでめくれます |
 | `practice.zip` | 当日の練習データ（50ファイル＋CSV2本＋完成見本＋指示文7本） |
-| `guide/事前準備の手順書_Mac版.pdf` | 前日にお送りした準備の手順（Mac） |
-| `guide/事前準備の手順書_Windows版.pdf` | 同（Windows） |
+| `guide/当日の手順_Mac版.pdf` | 当日の手順（Mac） |
+| `guide/当日の手順_Windows版.pdf` | 同（Windows） |
 
 ## 使い方
 
