@@ -1,4 +1,4 @@
-# AINOWAセミナー Vol.9「0から始める Claude Code 基礎編」
+# AINOWAセミナー Vol.9「Claude Code 入門講座」
 
 2026年12月22日(火) 19:00〜20:30／西大井 PORT2401
 主催：AINOWA / 株式会社kazeniwa
